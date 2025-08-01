@@ -1,0 +1,6 @@
+The prediction was mainly influenced by:
+- ProteinInUrine = 0.3 (reduces risk): Protein leakage into urine is a common sign of kidney damage.
+- MuscleCramps = 1.0 (increases risk): This may result from imbalanced electrolytes due to kidney problems.
+- GFR = 0.92 (reduces risk): A lower GFR means your kidneys are not filtering blood efficiently.
+- Itching = 1.0 (increases risk): Chronic itching can be a sign of toxin buildup in kidney disease.
+- SerumCreatinine = 0.35 (reduces risk): Elevated creatinine may indicate impaired kidney function.

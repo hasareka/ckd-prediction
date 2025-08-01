@@ -1,0 +1,16 @@
+Personalized Recommendations Based on Top Risk Factors:
+
+Itching = 1 — increases risk:
+Manage itching through hydration and medical consultation if it persists.
+
+Muscle cramps = 1 — increases risk:
+Frequent cramps may reflect electrolyte imbalance—medical advice is recommended.
+
+QualityOfLifeScore = 5 — increases risk:
+Your current status on 'QualityOfLifeScore' may affect your CKD risk. Please consult a healthcare provider.
+
+Medication adherence = 2 — increases risk:
+You sometimes miss medications. Try integrating them into daily habits for consistency.
+
+Age = 52 — increases risk:
+Your current status on 'Age' may affect your CKD risk. Please consult a healthcare provider.

@@ -1,0 +1,22 @@
+Feature,Patient Value,Risk Impact,SHAP Value,Why it matters
+ProteinInUrine,0.3,↓ Reduces Risk,-2.1233473,Protein leakage into urine is a common sign of kidney damage.
+MuscleCramps,1.0,↑ Increases Risk,2.0351157,This may result from imbalanced electrolytes due to kidney problems.
+GFR,0.92,↓ Reduces Risk,-1.3147106,A lower GFR means your kidneys are not filtering blood efficiently.
+Itching,1.0,↑ Increases Risk,1.2729373,Chronic itching can be a sign of toxin buildup in kidney disease.
+SerumCreatinine,0.35,↓ Reduces Risk,-1.2057943,Elevated creatinine may indicate impaired kidney function.
+SystolicBP,0.05,↓ Reduces Risk,-0.8747758,High blood pressure can damage kidney blood vessels.
+SleepQuality,2.0,↑ Increases Risk,0.8270283,
+FastingBloodSugar,0.33,↓ Reduces Risk,-0.6252098,"High blood sugar may stress kidneys, especially with diabetes."
+AlcoholConsumption,0.0,↑ Increases Risk,0.52438414,Heavy alcohol use can worsen kidney function and increase blood pressure.
+HemoglobinLevels,0.53,↓ Reduces Risk,-0.44811633,"Low hemoglobin may indicate anemia, often seen in chronic kidney disease."
+DietQuality,2.0,↓ Reduces Risk,-0.4313549,Poor diet can worsen kidney function by increasing inflammation and toxins.
+NSAIDsUse,1.0,↑ Increases Risk,0.42276326,
+SerumElectrolytesSodium,0.57,↓ Reduces Risk,-0.33956784,Abnormal sodium levels can indicate impaired kidney regulation.
+BMI,29.0,↑ Increases Risk,0.30853215,A high or low BMI can affect kidney health and is associated with other risk factors.
+SerumElectrolytesPotassium,0.2,↑ Increases Risk,0.29233816,High potassium may result from reduced kidney excretion.
+BUNLevels,0.4,↓ Reduces Risk,-0.28058285,High BUN levels are a sign that waste is building up in your blood.
+QualityOfLifeScore,5.0,↑ Increases Risk,0.27620292,A lower quality of life may reflect complications or symptoms of kidney disease.
+CholesterolHDL,0.5,↓ Reduces Risk,-0.16992584,Higher HDL (good cholesterol) is protective for your kidneys.
+NauseaVomiting,1.0,↓ Reduces Risk,-0.14309077,
+FatigueLevels,2.0,↑ Increases Risk,0.09272599,Fatigue is common when kidneys are not functioning properly.
+HbA1c,0.044,↑ Increases Risk,0.028131966,"Elevated HbA1c reflects poor long-term blood sugar control, increasing kidney risk."

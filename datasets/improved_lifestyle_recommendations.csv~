@@ -1,0 +1,36 @@
+Feature,ValueCondition,SHAPImpact,Recommendation
+BMI,>=30,Increases,"Your BMI indicates obesity, which can increase the risk of Chronic Kidney Disease as well as diabetes and hypertension. Aim to gradually reduce your weight through a balanced, calorie-controlled diet and regular physical activity. Prioritize whole grains, vegetables, lean proteins, and limit salt and processed foods. Consult a dietitian for a personalized nutrition plan. Engage in moderate physical activity like walking, swimming, or cycling for at least 30 minutes a day. Monitor your BMI and waist circumference regularly. If weight loss is difficult, consider medical weight management under a doctor's supervision. [Sources: CDC, National Kidney Foundation, WHO]"
+BMI,<18.5,Decreases,"Your BMI is in the underweight range. This could lead to muscle loss and weakness. Consider increasing calorie and protein intake through a balanced diet. Consult a dietitian to avoid malnutrition. [Source: WHO, National Kidney Foundation]"
+BMI,>=35,Increases,"Severe obesity significantly increases kidney stress. Consider a structured weight management program, potentially involving clinical support. [Source: CDC, Kidney Health Australia]"
+BMI,>=25,Increases,"Your BMI falls in the overweight range, which may increase your risk of Chronic Kidney Disease over time. Make small, sustainable changes to daily habits to gradually reduce excess weight. Exercise for at least 30 minutes most days. Eat home-cooked meals with vegetables, whole grains, and lean proteins. Avoid sugary drinks, fast food, and salty snacks. Stay hydrated and monitor food intake. Use a BMI or fitness tracker app to track progress. Consult a nutritionist or doctor for support. [Sources: National Kidney Foundation, WHO, Mayo Clinic]"
+Smoking,==1,Increases,"Smoking can significantly damage blood vessels and impair kidney function, especially in individuals at risk of CKD. It raises blood pressure and reduces oxygen flow to kidney tissues. It is strongly recommended to quit smoking. Seek help from cessation programs, support groups, or a healthcare provider. [Sources: National Kidney Foundation, WHO, CDC]"
+AlcoholConsumption,==0,Reduces,"You do not consume alcohol, which is excellent for kidney and overall health. Continue maintaining this healthy habit. [Source: WHO]"
+AlcoholConsumption,>14,Increases,Reduce alcohol intake to below 7 units per week. Excessive drinking stresses the kidneys and raises CKD risk.
+AlcoholConsumption,<=7,Reduces,Your alcohol consumption is moderate. Maintain this level to support kidney health.
+AlcoholConsumption,==0,Reduces,"You abstain from alcohol, which supports kidney health. Keep it up!"
+PhysicalActivity,<3,Increases,"Engage in regular physical activity (e.g., 30 mins of walking daily). This helps regulate blood pressure and kidney function."
+PhysicalActivity,>=6,Reduces,Great physical activity levels! Continue your routine to support long-term health.
+DietQuality,<3,Increases,"Improve your diet by including more fruits, vegetables, and whole grains. Limit salt and processed foods."
+SleepQuality,<6,Increases,Poor sleep affects kidney repair mechanisms. Aim for 7â€“8 hours of quality sleep per night.
+MedicalCheckupsFrequency,<1,Increases,Increase routine medical checkups to catch kidney issues early and monitor health parameters.
+WaterQuality,==0,Increases,Ensure access to clean drinking water. Poor water quality can lead to toxin accumulation and kidney damage.
+FamilyHistoryKidneyDisease,==1,Increases,You have a family history of kidney disease. Stay vigilant with regular checkups and maintain a kidney-friendly lifestyle.
+MedicationAdherence,<4,Increases,"Improve adherence to prescribed medications to effectively manage conditions affecting kidneys (e.g., diabetes, hypertension)."
+HealthLiteracy,<4,Increases,Enhance your health knowledge by attending awareness programs or consulting healthcare providers to better manage CKD risks.
+NSAIDsUse,==1,Increases,"Frequent use of NSAIDs can damage kidneys. Limit use and consult a doctor for safer alternatives, especially for chronic pain. [Source: NKF]"
+SystolicBP,>=140,Increases,"High blood pressure is a major CKD risk factor. Manage it with medication, low-sodium diet, and physical activity. [Source: KDIGO]"
+ProteinInUrine,>=0.3,Increases,Protein in urine suggests kidney damage. Follow up with a nephrologist for further evaluation and possible medication. [Source: NKF]
+FastingBloodSugar,>=126,Increases,High blood sugar can damage kidney blood vessels. Follow a diabetic-friendly diet and monitor glucose levels. [Source: ADA]
+HbA1c,>=6.5,Increases,"Elevated HbA1c indicates diabetes. Manage with proper diet, medication, and lifestyle changes. [Source: ADA]"
+HydrationLevel,<1.5,Increases,Inadequate hydration stresses kidneys. Aim to drink at least 1.5â€“2 liters of clean water daily unless restricted. [Source: WHO]
+PotassiumIntake,>5.0,Increases,Excess potassium can be dangerous for CKD patients. Avoid high-potassium foods like bananas and potatoes. [Source: NKF]
+SodiumIntake,>2.3,Increases,Limit daily sodium intake to under 2.3g to reduce blood pressure and protect kidney function. [Source: CDC]
+Diuretics,==1,Varies,Use diuretics only under supervision to avoid electrolyte imbalances and dehydration. [Source: KDIGO]
+Statins,==1,Reduces,"You are currently using statins. These medications are important for managing cholesterol levels and reducing the risk of cardiovascular complications, which are common in CKD patients.
+– Make sure to adhere strictly to your prescription schedule to maintain effectiveness.
+– Report any muscle pain, weakness, or unusual fatigue to your doctor promptly, as these could be side effects.
+– Avoid grapefruit or grapefruit juice, as it can interfere with how statins are metabolized.
+– Have your liver function and cholesterol levels checked regularly as advised by your physician.
+– Discuss with your healthcare provider whether your statin dose needs adjustment based on your kidney function.
+[Source: KDIGO 2020 Clinical Practice Guideline, Mayo Clinic]"
+AntidiabeticMedications,==1,Reduces,"Helps control blood sugar levels, reducing kidney complications in diabetic patients. Follow dosage strictly. [Source: ADA]"

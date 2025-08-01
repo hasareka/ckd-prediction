@@ -1,0 +1,10 @@
+__pycache__/
+*.pkl
+*.db
+*.zip
+*.pyc
+*.ipynb_checkpoints
+outputs/models/
+outputs/recommendation_model/
+outputs/reports/
+outputs/predictions.csv
